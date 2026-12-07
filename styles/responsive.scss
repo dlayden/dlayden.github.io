@@ -1,0 +1,86 @@
+/*-- scss:rules --*/
+@media (max-width: 900px) {
+  .home-shell {
+    grid-template-columns: minmax(0, 1fr) 245px;
+    column-gap: 2rem;
+  }
+
+  .portrait-meta {
+    gap: 0.4rem;
+  }
+
+  .home-links p {
+    gap: 0.35rem;
+  }
+
+  .home-location {
+    font-size: 0.7rem;
+  }
+
+}
+
+@media (max-width: 800px) {
+  .home-shell {
+    grid-template-columns: 1fr;
+    grid-template-areas: "title" "copy" "portrait" "timeline";
+    padding: 0.5rem 0 1.5rem;
+    row-gap: 1.7rem;
+  }
+
+  .portrait-column {
+    justify-self: center;
+    max-width: 280px;
+  }
+
+  .home-location { font-size: 0.75rem; }
+
+  .home-icon-link {
+    min-width: 1.6rem;
+    min-height: 2.5rem;
+  }
+
+  .home-copy > p:not(.eyebrow) { font-size: 1.05rem; }
+
+  .home-copy > p.home-lead { font-size: 1.15rem; }
+
+  .eyebrow { white-space: normal; }
+
+  .timeline-entry {
+    grid-template-columns: 96px 12px minmax(0, 1fr);
+    column-gap: 0.65rem;
+  }
+
+  .timeline-date { font-size: 0.82rem; }
+
+  .timeline-institution { font-size: 1.05rem; }
+
+  .timeline-content p { font-size: 0.92rem; }
+
+}
+
+@media (max-width: 700px) {
+  .navbar { min-height: 4rem; }
+
+  .navbar-brand { font-size: 1.42rem; }
+
+  main.content { padding-top: 2.8rem; }
+
+  .quarto-listing-default .quarto-post {
+    display: block;
+    padding: 1.8rem 0;
+  }
+
+  .quarto-listing-default .quarto-post .metadata { margin-bottom: 0.65rem; }
+
+  .process-row {
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .process-row span { width: 100%; text-align: center; }
+
+  .wide-figure {
+    width: 100vw;
+    padding-inline: 1.5rem;
+  }
+}

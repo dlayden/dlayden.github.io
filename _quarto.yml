@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/**
+    - CNAME
+    - .nojekyll
+  preview:
+    port: 4242
+    browser: false
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+
+website:
+  title: "David Layden"
+  description: "Research at the intersection of physics, computation, and machine learning."
+  site-url: "https://www.davidlayden.com"
+  navbar:
+    title: "David Layden"
+    background: primary
+    pinned: true
+    right:
+      - text: "Research"
+        href: research.qmd
+      - text: "Posts"
+        href: posts.qmd
+  search: false
+  draft-mode: gone
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles/site.scss
+      - styles/responsive.scss
+    toc: false
+    link-external-newwindow: true
+    anchor-sections: true
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
+    include-after-body: js/site.js
+
+execute:
+  freeze: auto

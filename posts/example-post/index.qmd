@@ -1,0 +1,99 @@
+---
+title: "A small trick at the boundary of sampling and optimization"
+draft: true
+date: 2026-09-29
+description: "A representative technical note showing how a familiar optimization problem can hide a sampling procedure."
+author: "David Layden"
+toc: true
+toc-location: left
+toc-title: "Contents"
+toc-depth: 2
+reference-location: margin
+page-layout: article
+format:
+  html:
+    theme:
+      - cosmo
+      - ../../styles/site.scss
+      - ../../styles/posts.scss
+      - ../../styles/responsive.scss
+    include-after-body: ../../js/site.js
+---
+
+This is a representative long-form post, built to test the parts of the site that technical writing will depend on: equations, sidenotes, figures, code, and optional detail. The subject is deliberately compact so the layout—not the final editorial voice—can take center stage.
+
+## From choices to samples
+
+Suppose a model assigns a score $x_i$ to each of $K$ discrete outcomes. The softmax distribution is
+
+$$
+p_i = \frac{e^{x_i}}{\sum_{j=1}^{K} e^{x_j}}.
+$$ {#eq-softmax}
+
+There is a pleasing connection between drawing from this distribution and solving a noisy optimization problem.[^history] If $g_i$ are independent standard Gumbel random variables, then
+
+$$
+\operatorname*{arg\,max}_i \{x_i + g_i\} \sim \operatorname{Categorical}(p_1,\ldots,p_K).
+$$ {#eq-gumbel}
+
+[^history]: This identity is often called the Gumbel–max trick. A real post would use this margin for context, intuition, or a connection to another field—not for essential steps in the argument.
+
+Equation @eq-gumbel turns a categorical sample into a perturbed maximization. That change of viewpoint is useful whenever optimization tools are readily available but direct sampling feels awkward.
+
+::: {.callout-note collapse="true"}
+## Proof sketch
+
+For any index $i$, condition on the value of $g_i$ and require every competing perturbed score to be smaller. Independence turns that event into a product of cumulative distribution functions. Integrating over $g_i$ leaves exactly the softmax probability in @eq-softmax.
+
+The point of this section is also practical: technical detail can stay one click away without interrupting the main line of the article.
+:::
+
+## A geometric view
+
+The figure below stands in for a normal inline diagram. It stays aligned with the reading column and should feel like part of the argument rather than decoration.
+
+::: {.figure-demo .figure-inline}
+::: {.demo-axis}
+<span style="height: 38%"></span><span style="height: 62%"></span><span style="height: 84%"></span><span style="height: 51%"></span><span style="height: 70%"></span>
+:::
+<p>Five scores after independent perturbations. The tallest becomes the sample.</p>
+:::
+
+The same mechanism can also be shown as a wider visual pause. Wide figures should be used sparingly: they are most valuable when a diagram needs room to reveal a structure the prose cannot.
+
+::: {.wide-figure}
+::: {.wide-figure-inner}
+<p class="figure-kicker">Perturb → compare → select</p>
+<div class="process-row"><span>scores $x_i$</span><b>+</b><span>noise $g_i$</span><b>→</b><span>one categorical draw</span></div>
+<p class="figure-caption">A wide figure treatment on a quiet gray field.</p>
+:::
+:::
+
+## A computational sketch
+
+The implementation is almost a transcription of the mathematics:
+
+```python
+import numpy as np
+
+def gumbel_max(logits, rng=np.random.default_rng()):
+    noise = rng.gumbel(size=len(logits))
+    return np.argmax(logits + noise)
+```
+
+::: {.callout-tip collapse="true"}
+## Technical detail: numerical stability
+
+Adding a constant to every score changes neither the softmax probabilities nor the maximizing index. This lets us recenter very large or very small logits before other downstream computations.
+:::
+
+## Why this belongs here
+
+Small identities like this can act as bridges. An optimization researcher may see a randomized argmax; a probabilist may see an exact sampler; a machine-learning researcher may see a route toward relaxations and gradient estimators. The durable idea is not the trick alone, but the ability to translate between computational languages.
+
+::: {.related-posts}
+### Related posts
+
+More notes will appear here as the collection grows.
+:::
+

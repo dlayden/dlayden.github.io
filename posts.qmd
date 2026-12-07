@@ -1,0 +1,9 @@
+---
+title: "Posts"
+page-layout: full
+---
+
+::: {.page-intro}
+I’ll be adding research notes and explainers here over the next couple of months. Please check back.
+:::
+

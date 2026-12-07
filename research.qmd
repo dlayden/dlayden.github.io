@@ -1,0 +1,120 @@
+---
+title: "Research"
+pagetitle: "Research"
+description: "Research in quantum computation, sampling, simulation, and the effects of physical noise."
+page-layout: full
+body-classes: research-page
+format:
+  html:
+    css: styles/research.css
+    anchor-sections: false
+---
+
+::: {.research-shell}
+::: {.research-intro}
+My research lies at the intersection of physics, computation, and machine learning. I work on two complementary questions: *how physical dynamics can be used for computation*, and *how computation must adapt to realistic physical dynamics and noise*. My current work focuses on sampling, generative modeling, and quantum simulation, exploring how quantum physics can provide new structures and methods for modern ML---and vice versa.
+:::
+
+::: {.research-columns}
+::: {.research-column}
+::: {.direction-header}
+## Dynamics for<br>computation and inference
+
+:::
+
+::: {.project-stream}
+::: {.research-project}
+### Wavefunction flows
+
+<img src="assets/wavefunction-flows-figure-1.png" class="project-figure" width="1713" height="903" alt="Classical and quantum inference pathways for flow models, sharing the same classical training stage.">
+
+::: {.project-citation}
+[D. Layden et al., **NeurIPS** (2026)](https://neurips.cc/virtual/2026/poster/154358)
+:::
+:::
+
+::: {.research-project}
+### Quantum-enhanced MCMC
+
+<img src="assets/mcmc-mixing.svg" class="project-figure" width="960" height="450" alt="Illustrative sample histograms showing poor and better mixing relative to the same target probability distribution.">
+
+::: {.project-citation}
+[D. Layden et al., **Nature** (2023)](https://www.nature.com/articles/s41586-023-06095-4)
+:::
+
+:::
+
+::: {.research-project}
+### Interference in quantum simulation
+
+::: {.project-citation}
+[D. Layden, **Phys. Rev. Lett.** (2022)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.210501)
+:::
+
+:::
+:::
+:::
+
+::: {.research-column}
+::: {.direction-header}
+## Computation under<br>physical dynamics
+
+:::
+
+::: {.project-stream}
+::: {.research-project}
+### Error-correcting codes tailored to correlated noise
+
+<img src="assets/correlated-noise-illustration.png" class="project-figure correlated-noise-figure" width="1536" height="1024" alt="Schematic of noise affecting a central spin coupled to three surrounding spins.">
+
+::: {.project-citation}
+[D. Layden et al., **Phys. Rev. Lett.** (2020)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.020504)
+:::
+
+:::
+
+::: {.research-project}
+### Error mitigation for non-Clifford gates
+
+::: {.project-citation}
+[D. Layden et al., **Quantum** (2026)](https://quantum-journal.org/papers/q-2026-02-10-2003/)
+:::
+
+:::
+
+::: {.research-project}
+### Error-corrected quantum sensing
+
+::: {.project-citation}
+[D. Layden et al., **Phys. Rev. Lett.** (2019)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.040502)<br>
+[D. Layden and P. Cappellaro, **npj Quantum Inf.** (2018)](https://www.nature.com/articles/s41534-018-0082-2)
+:::
+
+:::
+:::
+:::
+
+:::
+
+::: {.research-notes}
+::: {.research-note}
+<p class="research-label">Patents</p>
+
+- D. Layden et al., [Noise characterization for non-Clifford quantum gates](https://patents.google.com/patent/US12524696B2/en) · U.S. Patent No. 12,524,696
+- D. Layden et al., [Quantum-classical Markov chain Monte Carlo](https://patents.google.com/patent/US20230297865A1/en) · U.S. Patent Application No. 17/699,041
+- D. Layden, [Shaping quantum channels with random Pauli gates](https://patents.google.com/patent/US20250086487A1/en) · U.S. Patent Application No. 18/463,899
+- D. Layden et al., [Characterizing noisy non-Clifford gates through...](https://patents.google.com/patent/US20250096801A1/en) · U.S. Patent Application No. 18/468,473
+- D. Layden et al., [Characterizing noisy non-Clifford gates through...](https://patents.google.com/patent/US20250094847A1/en) · U.S. Patent Application No. 18/468,418
+:::
+
+::: {.research-note}
+<p class="research-label">Selected coverage</p>
+
+- [A fast quantum route to random numbers](https://www.nature.com/articles/d41586-023-02176-6) · *Nature* *News & Views*
+- [Quantum twist on common computer algorithm promises useful speed boost](https://www.newscientist.com/article/2381793-quantum-twist-on-common-computer-algorithm-promises-useful-speed-boost/) · *New Scientist*
+- [Correcting the "jitters" in quantum devices](https://www.weforum.org/stories/emerging-technologies/quantum-computers-errors-technology/) · *World Economic Forum & MIT News*
+- [New error correction method provides key step toward quantum computing](https://www.army.mil/article/233644/new_error_correction_method_provides_key_step_toward_quantum_computing) · *U.S. Army Research Laboratory*
+- [Letter to the editor regarding Technology Quarterly: Quantum Devices](https://www.economist.com/news/letters/21719756-scoxit-domino-theory-quantum-physics-refugees-inequality-apostrophes-letters) · *The Economist*
+:::
+:::
+:::

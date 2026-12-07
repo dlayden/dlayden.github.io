@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 204" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual distribution flow</title>
+  <desc id="desc">A broad initial distribution flows through intermediate stages toward a structured final distribution. This is a conceptual illustration, not research data.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#e6edf3"/>
+      <stop offset="1" stop-color="#dce9f0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="678" height="202" fill="none" stroke="#dce3e8"/>
+  <path d="M40 132 C80 132 77 73 121 73 C165 73 162 132 202 132" fill="none" stroke="#9aafc0" stroke-width="3"/>
+  <path d="M234 132 C265 132 269 91 295 91 C321 91 324 132 347 132 C369 132 370 92 398 92 C422 92 425 132 447 132" fill="none" stroke="#6489a6" stroke-width="3"/>
+  <path d="M474 132 C492 132 494 109 506 109 C519 109 521 132 531 132 C542 132 544 57 560 57 C576 57 578 132 588 132 C599 132 601 94 614 94 C627 94 628 132 642 132" fill="none" stroke="#244f73" stroke-width="3"/>
+  <path d="M202 101 H231 M220 91 L231 101 L220 111 M447 101 H474 M463 91 L474 101 L463 111" fill="none" stroke="#8a9dac" stroke-width="2"/>
+  <path d="M39 132 H203 M233 132 H448 M473 132 H642" stroke="#b6c4ce" stroke-width="1"/>
+  <g fill="#697985" font-family="Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle">
+    <text x="121" y="174">simple density</text>
+    <text x="340" y="174">learned flow</text>
+    <text x="559" y="174">structured density</text>
+  </g>
+</svg>

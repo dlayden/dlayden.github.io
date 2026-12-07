@@ -1,0 +1,64 @@
+---
+pagetitle: "David Layden — Physics, computation, and machine learning"
+description: "David Layden is a physicist working on computation across quantum dynamics, probability, inference, and machine learning."
+page-layout: full
+body-classes: home-page
+---
+
+::: {.home-shell}
+<p class="eyebrow">Physics · Computation · Machine Learning</p>
+
+::: {.home-copy}
+<p class="home-lead">I’m a physicist at the MIT-IBM Computing Research Lab working across quantum computing and machine learning.</p>
+
+My current research focuses on sampling and generative modeling through new connections between quantum computation and modern ML. More broadly, I work on quantum algorithms and simulation, error correction, and error mitigation.
+:::
+
+::: {.portrait-column}
+<div class="portrait-frame"><img src="assets/headshot-source.jpg" alt="David Layden" width="5132" height="3421" decoding="async"></div>
+
+::: {.portrait-meta}
+<div class="home-location"><span class="bi bi-geo-alt-fill" aria-hidden="true"></span><span>Cambridge, MA</span></div>
+
+::: {.home-links}
+[<span class="bi bi-envelope-fill" aria-hidden="true"></span>](mailto:davidlayden1@gmail.com){.home-icon-link aria-label="Email" title="Email"}
+[<span class="bi bi-mortarboard-fill" aria-hidden="true"></span>](https://scholar.google.ca/citations?hl=en&user=Ub0fpQ8AAAAJ){.home-icon-link aria-label="Google Scholar" title="Google Scholar"}
+[<span class="bi bi-twitter-x" aria-hidden="true"></span>](https://x.com/layden_variable){.home-icon-link aria-label="X (formerly Twitter)" title="X (formerly Twitter)"}
+[<span class="bi bi-linkedin" aria-hidden="true"></span>](https://www.linkedin.com/in/davidlayden/){.home-icon-link aria-label="LinkedIn" title="LinkedIn"}
+:::
+:::
+:::
+
+```{=html}
+<section class="background-timeline" aria-label="Professional and education timeline">
+<div class="timeline-list">
+<div class="timeline-entry">
+<div class="timeline-date">2020–present</div>
+<div class="timeline-marker" aria-hidden="true"></div>
+<div class="timeline-content">
+<div class="timeline-institution">IBM Research</div>
+<p>Staff Research Scientist</p>
+</div>
+</div>
+<div class="timeline-entry">
+<div class="timeline-date">2016–2020</div>
+<div class="timeline-marker" aria-hidden="true"></div>
+<div class="timeline-content">
+<div class="timeline-institution">MIT</div>
+<p>PhD · Quantum Science &amp; Engineering</p>
+</div>
+</div>
+<div class="timeline-entry">
+<div class="timeline-date">2010–2016</div>
+<div class="timeline-marker" aria-hidden="true"></div>
+<div class="timeline-content">
+<div class="timeline-institution">University of Waterloo</div>
+<p>MMath · Applied Mathematics</p>
+<p>BS · Mathematical Physics</p>
+</div>
+</div>
+</div>
+</section>
+```
+
+:::

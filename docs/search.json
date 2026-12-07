@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research lies at the intersection of physics, computation, and machine learning. I work on two complementary questions: how physical dynamics can be used for computation, and how computation must adapt to realistic physical dynamics and noise. My current work focuses on sampling, generative modeling, and quantum simulation, exploring how quantum physics can provide new structures and methods for modern ML—and vice versa.\n\n\n\n\n\n\n\n\n\n\n\nD. Layden et al., NeurIPS (2026)\n\n\n\n\n\n\nD. Layden et al., Nature (2023)\n\n\n\n\n\nD. Layden, Phys. Rev. Lett. (2022)\n\n\n\n\n\n\n\n\n\n\n\n\n\nD. Layden et al., Phys. Rev. Lett. (2020)\n\n\n\n\n\nD. Layden et al., Quantum (2026)\n\n\n\n\n\nD. Layden et al., Phys. Rev. Lett. (2019) D. Layden and P. Cappellaro, npj Quantum Inf. (2018)\n\n\n\n\n\n\n\n\nPatents\n\n\nD. Layden et al., Noise characterization for non-Clifford quantum gates · U.S. Patent No. 12,524,696\nD. Layden et al., Quantum-classical Markov chain Monte Carlo · U.S. Patent Application No. 17/699,041\nD. Layden, Shaping quantum channels with random Pauli gates · U.S. Patent Application No. 18/463,899\nD. Layden et al., Characterizing noisy non-Clifford gates through… · U.S. Patent Application No. 18/468,473\nD. Layden et al., Characterizing noisy non-Clifford gates through… · U.S. Patent Application No. 18/468,418\n\n\n\n\nSelected coverage\n\n\nA fast quantum route to random numbers · Nature News & Views\nQuantum twist on common computer algorithm promises useful speed boost · New Scientist\nCorrecting the “jitters” in quantum devices · World Economic Forum & MIT News\nNew error correction method provides key step toward quantum computing · U.S. Army Research Laboratory\nLetter to the editor regarding Technology Quarterly: Quantum Devices · The Economist"
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Posts",
+    "section": "",
+    "text": "I’ll be adding research notes and explainers here over the next couple of months. Please check back."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "David Layden",
+    "section": "",
+    "text": "Physics · Computation · Machine Learning\n\n\n\nI’m a physicist at the MIT-IBM Computing Research Lab working across quantum computing and machine learning.\n\nMy current research focuses on sampling and generative modeling through new connections between quantum computation and modern ML. More broadly, I work on quantum algorithms and simulation, error correction, and error mitigation.\n\n\n\n\n\n\n\nCambridge, MA\n\n\n   \n\n\n\n\n\n\n2020–present\n\n\nIBM Research\nStaff Research Scientist\n\n\n\n2016–2020\n\n\nMIT\nPhD · Quantum Science & Engineering\n\n\n\n2010–2016\n\n\nUniversity of Waterloo\nMMath · Applied Mathematics\nBS · Mathematical Physics"
+  }
+]
