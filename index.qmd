@@ -3,6 +3,8 @@ pagetitle: "David Layden — Physics, computation, and machine learning"
 description: "David Layden is a physicist working on computation across quantum dynamics, probability, inference, and machine learning."
 page-layout: full
 body-classes: home-page
+aliases:
+  - /neurips2026/index.html
 ---
 
 ::: {.home-shell}

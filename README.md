@@ -29,6 +29,14 @@ draft: true
 
 Write the rest in ordinary Markdown. Remove `draft: true` (or set it to `false`) when the post is ready for a future public build.
 
+## NeurIPS poster QR code
+
+`/neurips2026` currently redirects to the homepage through the `aliases`
+entry in `index.qmd`. When the paper's post is ready, move that entry
+(`- /neurips2026/index.html`) from the homepage's YAML header to the post's
+YAML header. Render again, then commit and push the source and `docs/` together.
+The printed QR code will stay the same while its destination changes.
+
 ## GitHub Pages
 
 This folder is the local checkout of `dlayden/dlayden.github.io`.
