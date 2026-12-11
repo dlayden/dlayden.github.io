@@ -47,6 +47,8 @@ My research lies at the intersection of physics, computation, and machine learni
 ::: {.research-project}
 ### Interference in quantum simulation
 
+<img src="assets/trotter-interference.svg" class="project-figure" width="560" height="272" alt="On a curved surface, alternating A and B moves approximate a dashed target trajectory. Small gaps show A–B steps on the left and A/2–B–A/2 steps on the right.">
+
 ::: {.project-citation}
 [D. Layden, **Phys. Rev. Lett.** (2022)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.210501)
 :::
@@ -84,6 +86,8 @@ My research lies at the intersection of physics, computation, and machine learni
 
 ::: {.research-project}
 ### Error-corrected quantum sensing
+
+<img src="assets/error-corrected-quantum-sensing.png" class="project-figure" width="1774" height="887" alt="A quantum error-correction gate preserves the blue signal while reducing the amplitude of the red noise.">
 
 ::: {.project-citation}
 [D. Layden et al., **Phys. Rev. Lett.** (2019)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.040502)<br>
