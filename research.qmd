@@ -26,7 +26,7 @@ format:
               content: "";
               position: absolute;
               top: 0;
-              left: 2.036%; /* The label centers are 34 px apart in the 1670 px source. */
+              left: 2.093%; /* The label centers are 35 px apart in the 1672 px source. */
               width: 100%;
               height: 7%;
               background: var(--resonator-artwork) left top / 100% auto no-repeat;
@@ -93,8 +93,8 @@ My research lies at the intersection of physics, computation, and machine learni
 ::: {.research-project}
 ### Hardware-adapted error correction {#error-correcting-codes-tailored-to-correlated-noise}
 
-<span class="project-figure resonator-figure" style="--resonator-artwork: url(assets/correlated-noise-resonator-light-weights.webp)">
-<img src="assets/correlated-noise-resonator-light-weights.webp" class="project-figure" width="1670" height="942" alt="A stray photon enters a microwave resonator. A trace above it shows the photon occupation jumping among three levels over time. The resonator couples with different strengths to two transmon circuits that together encode one logical qubit.">
+<span class="project-figure resonator-figure" style="--resonator-artwork: url(assets/correlated-noise-resonator-blue-circuits.webp)">
+<img src="assets/correlated-noise-resonator-blue-circuits.webp" class="project-figure" width="1672" height="941" alt="A stray photon enters a microwave resonator. A trace above it shows the photon occupation jumping among three levels over time. The resonator couples with different strengths to two transmon circuits that together encode one logical qubit.">
 </span>
 
 ::: {.project-citation}
@@ -117,7 +117,7 @@ My research lies at the intersection of physics, computation, and machine learni
 ::: {.research-project}
 ### Error-corrected quantum sensing
 
-<img src="assets/error-corrected-quantum-sensing.png" class="project-figure" width="1774" height="887" alt="A quantum error-correction gate preserves the blue signal while reducing the amplitude of the red noise.">
+<img src="assets/error-corrected-quantum-sensing.png" class="project-figure" width="1774" height="887" alt="A quantum error-correction gate preserves the blue signal while reducing the amplitude of the noise, shown in orange.">
 
 ::: {.project-citation}
 [D. Layden et al., **Phys. Rev. Lett.** (2019)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.040502)<br>

@@ -17,7 +17,7 @@
       .step { fill: #24394b; text-anchor: middle; }
       .step-label { font-size: 16px; font-weight: 600; text-anchor: middle; }
       .a { stroke: #3d6887; }
-      .b { stroke: #c79548; }
+      .b { stroke: #c88b4c; }
       .target { fill: none; stroke: #6f7f89; stroke-width: 2.2; stroke-dasharray: 5.5 4; }
     </style>
   </defs>
