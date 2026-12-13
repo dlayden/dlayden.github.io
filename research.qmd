@@ -44,7 +44,7 @@ My research lies at the intersection of physics, computation, and machine learni
 ::: {.research-columns}
 ::: {.research-column}
 ::: {.direction-header}
-## Dynamics for<br>computation and inference
+## [Dynamics for]{.direction-setup} [computation & inference]{.direction-topic} {#dynamics-for-computation-and-inference}
 
 :::
 
@@ -85,7 +85,7 @@ My research lies at the intersection of physics, computation, and machine learni
 
 ::: {.research-column}
 ::: {.direction-header}
-## Computation under<br>physical dynamics
+## [Computation under]{.direction-setup} [realistic physical dynamics]{.direction-topic} {#computation-under-physical-dynamics}
 
 :::
 
