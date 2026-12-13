@@ -134,9 +134,9 @@ My research lies at the intersection of physics, computation, and machine learni
 ::: {.research-note}
 <p class="research-label">Patents</p>
 
+- D. Layden et al., [Quantum-classical Markov chain Monte Carlo](https://patents.google.com/patent/US12755174B2/en) · U.S. Patent No. 12,755,174
 - D. Layden et al., [Noise characterization for non-Clifford quantum gates](https://patents.google.com/patent/US12524696B2/en) · U.S. Patent No. 12,524,696
-- D. Layden et al., [Quantum-classical Markov chain Monte Carlo](https://patents.google.com/patent/US20230297865A1/en) · U.S. Patent Application No. 17/699,041
-- D. Layden, [Shaping quantum channels with random Pauli gates](https://patents.google.com/patent/US20250086487A1/en) · U.S. Patent Application No. 18/463,899
+- D. Layden, [Shaping quantum channels with random Pauli gates](https://patents.google.com/patent/US12818236B2/en) · U.S. Patent No. 12,818,236
 - D. Layden et al., [Characterizing noisy non-Clifford gates through...](https://patents.google.com/patent/US20250096801A1/en) · U.S. Patent Application No. 18/468,473
 - D. Layden et al., [Characterizing noisy non-Clifford gates through...](https://patents.google.com/patent/US20250094847A1/en) · U.S. Patent Application No. 18/468,418
 :::
