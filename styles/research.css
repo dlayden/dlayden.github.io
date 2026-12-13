@@ -135,10 +135,27 @@ body.research-page #title-block-header .description {
   margin: 0;
 }
 
+.error-mitigation-figure {
+  width: calc(100% + 1.25rem);
+  max-width: none;
+  margin-inline: -0.625rem;
+}
+
 .correlated-noise-figure {
-  width: 70%;
-  margin-inline: auto;
-  background: #fff;
+  position: relative;
+  left: -3%;
+}
+
+/* Only the occupation label occupies the top 7% of the source image. */
+.correlated-noise-diagram {
+  clip-path: inset(7% 0 0);
+}
+
+.correlated-noise-occupation-label {
+  position: absolute;
+  top: 0;
+  left: 2.036%; /* Align the label centers, 34 px apart in the 1670 px source. */
+  clip-path: inset(0 0 93%);
 }
 
 .research-project p:has(> .project-figure) {

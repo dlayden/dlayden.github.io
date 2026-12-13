@@ -26,7 +26,7 @@ My research lies at the intersection of physics, computation, and machine learni
 ::: {.research-project}
 ### Wavefunction flows
 
-<img src="assets/wavefunction-flows-figure-1.png" class="project-figure" width="1713" height="903" alt="Classical and quantum inference pathways for flow models, sharing the same classical training stage.">
+<img src="assets/wavefunction-flows-thumbnail.png" class="project-figure" width="1728" height="910" alt="Data feeds a training GPU. Its learned score goes to a second GPU that draws a classical sample and to a quantum computer that prepares a state with amplitudes given by the square root of the learned density.">
 
 ::: {.project-citation}
 [D. Layden et al., **NeurIPS** (2026)](https://neurips.cc/virtual/2026/poster/154358)
@@ -36,7 +36,7 @@ My research lies at the intersection of physics, computation, and machine learni
 ::: {.research-project}
 ### Quantum-enhanced MCMC
 
-<img src="assets/mcmc-mixing.svg" class="project-figure" width="960" height="450" alt="Illustrative sample histograms showing poor and better mixing relative to the same target probability distribution.">
+<img src="assets/quantum-enhanced-mcmc-v7.webp" class="project-figure" width="1774" height="1000" alt="Pale blue contour bands show Boltzmann probability, p(x) proportional to exp(−E(x)/T). Three gray chains zigzag into each mode from outside, wander within it and end in small arrowheads. A black quantum-enhanced chain makes two long jumps to visit all three modes.">
 
 ::: {.project-citation}
 [D. Layden et al., **Nature** (2023)](https://www.nature.com/articles/s41586-023-06095-4)
@@ -65,9 +65,12 @@ My research lies at the intersection of physics, computation, and machine learni
 
 ::: {.project-stream}
 ::: {.research-project}
-### Error-correcting codes tailored to correlated noise
+### Hardware-adapted error correction {#error-correcting-codes-tailored-to-correlated-noise}
 
-<img src="assets/correlated-noise-illustration.png" class="project-figure correlated-noise-figure" width="1536" height="1024" alt="Schematic of noise affecting a central spin coupled to three surrounding spins.">
+<span class="project-figure correlated-noise-figure">
+<img src="assets/correlated-noise-resonator-light-weights.webp" class="project-figure correlated-noise-diagram" width="1670" height="942" alt="A stray photon enters a microwave resonator. A trace above it shows the photon occupation jumping among three levels over time. The resonator couples with different strengths to two transmon circuits that together encode one logical qubit.">
+<img src="assets/correlated-noise-resonator-light-weights.webp" class="project-figure correlated-noise-occupation-label" width="1670" height="942" alt="" aria-hidden="true">
+</span>
 
 ::: {.project-citation}
 [D. Layden et al., **Phys. Rev. Lett.** (2020)](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.020504)
@@ -76,7 +79,9 @@ My research lies at the intersection of physics, computation, and machine learni
 :::
 
 ::: {.research-project}
-### Error mitigation for non-Clifford gates
+### Error mitigation & characterization
+
+<img src="assets/error-mitigation-characterization.png" class="project-figure error-mitigation-figure" width="1400" height="536" alt="Weighted circuit measurements recover the ideal expectation curve on the left. A damped fit to repeated-gate measurements characterizes noise despite preparation and measurement errors on the right.">
 
 ::: {.project-citation}
 [D. Layden et al., **Quantum** (2026)](https://quantum-journal.org/papers/q-2026-02-10-2003/)
