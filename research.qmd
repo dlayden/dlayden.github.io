@@ -6,10 +6,10 @@ page-layout: full
 body-classes: research-page
 format:
   html:
-    css: styles/research.css
     anchor-sections: false
     include-in-header:
-      text: |
+      - file: styles/research-head.html
+      - text: |
         <style>
           .resonator-figure {
             position: relative;
